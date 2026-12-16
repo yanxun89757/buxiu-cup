@@ -766,7 +766,7 @@ window.__CFG__ = {
   /* —— 基础信息 —— */
   editionLabel: "第 三 届",
   openDate: "待定",                       // 例："2027年2月14日"；填"待定"则全站显示待定
-  crownSponsor: "",                       // 冠名赞助商昵称，例："F哥"；留空显示"虚位以待"
+  crownSponsor: "f哥",                     // 冠名赞助商昵称（当前为赞助榜首）；留空显示"虚位以待"
   crownTitle: "",                         // 冠名赛事全称，例："F哥一夜七次郎邀请赛"
   statusText: "第三届筹备启动 · 开赛日期待定 · 战队报名与赞助招募中",
   version: "DOTA1 6.83",
@@ -776,11 +776,21 @@ window.__CFG__ = {
   /* —— 奖金：根据赞助金额确定；未定前填 "待定"，确定后填数字（如 800，全站自动带 ¥） —— */
   prizes: { champ: "待定", second: "待定", third: "待定", ind: "待定", mvp: "待定" },
 
+  /* —— 报名费与人数：奖池 = 赞助合计 + 每人费用 × 人数（改这里自动重算） —— */
+  entryFee: 30,
+  headcount: 25,
+
   /* —— 加群 —— */
   qqGroup: "",                            // QQ群号，例："123456789"；留空显示"群号将在筹备公告中公布"
 
   /* —— 赞助榜（按 amount 从高到低自动排序；第1-3名显示钻石/黄金/白银档位卡） —— */
-  sponsors: [],
+  sponsors: [
+    { name: "f哥", amount: 1000, msg: "" },
+    { name: "西瓦卷轴", amount: 199, msg: "" },
+    { name: "阿七", amount: 666, msg: "" },
+    { name: "有希哥哥", amount: 5, msg: "" },
+    { name: "阿超", amount: 88, msg: "" }
+  ],
   /* 示例：
   sponsors: [
     { name: "某大佬", amount: 500, msg: "第三届加油！", time: "2026-12-14T08:00:00.000Z" }
@@ -797,9 +807,10 @@ window.__CFG__ = {
 
   /* —— 筹备动态 —— */
   news: [
+    { date: "2026.12.16", title: "赞助榜开启 · f哥冠名第三届", text: "f哥以 1000 元领跑第三届赞助榜，成为本届冠名赞助商。报名费每人 30 元、已报名 25 人，奖池随赞助持续增长。" },
     { date: "2026.12.14", title: "第三届「不朽杯」筹备启动", text: "DOTA菜鸟欢乐群宣布筹备第三届不朽杯，继续落地 16 平台，经典 DOTA1 6.83 版本。" },
     { date: "进行中", title: "规则草案拟定", text: "拟沿用第二届赛制（BO2 积分赛 + 双败淘汰赛），最终规则以组委会正式公示为准。" },
-    { date: "进行中", title: "战队 & 赞助招募", text: "欢迎第二届老队伍回归、新队伍加入！冠名赞助虚位以待，赞助通道已开启。" }
+    { date: "进行中", title: "战队 & 赞助招募", text: "欢迎第二届老队伍回归、新队伍加入！赞助榜实时更新，赞助通道持续开放。" }
   ]
 };
 </script>
@@ -848,7 +859,7 @@ window.__CFG__ = {
     <div class="hero-crown-tag"><span>冠名赞助</span><b id="crownName">虚位以待</b></div>
     <h1 class="hero-title">不 朽 杯</h1>
     <div class="hero-subtitle">DOTA菜鸟欢乐群 · 16平台 社群邀请赛</div>
-    <p class="hero-desc">菜鸟也能封神。第三届「不朽杯」<b style="color:var(--gold-bright)">筹备启动</b>，冠名赞助虚位以待，诚邀各路英雄集结冰封王座，共赴欢乐战场。</p>
+    <p class="hero-desc">菜鸟也能封神。第三届「不朽杯」<b style="color:var(--gold-bright)">筹备启动</b>，由 <b style="color:var(--gold-bright)" data-cfg="crownSponsor" data-default="虚位以待">虚位以待</b> 冠名赞助，诚邀各路英雄集结冰封王座，共赴欢乐战场。</p>
     <div class="slogan">挥戈逐鹿，不负相逢！<br>呼吸不停，dota不止！</div>
 
     <div class="hero-actions">
@@ -913,6 +924,7 @@ window.__CFG__ = {
         <li><b>团队奖</b>：冠军 <b><span data-cfg="prizes.champ" data-money>待定</span></b> · 亚军 <b><span data-cfg="prizes.second" data-money>待定</span></b> · 季军 <b><span data-cfg="prizes.third" data-money>待定</span></b></li>
         <li><b>个人奖</b>（每项 <span data-cfg="prizes.ind" data-money>待定</span>）：总助攻最多 · 总杀戮最多 · 总死亡数最多</li>
         <li><b>总决赛 MVP</b>：<b><span data-cfg="prizes.mvp" data-money>待定</span></b></li>
+        <li><b>报名费</b>：每人 <span data-cfg="entryFee" data-money>30</span> · 共 <span data-cfg="headcount">25</span> 人，合计 <b>¥<span id="entryTotal">750</span></b></li>
         <li>奖金<b>根据赞助金额确定</b>，赞助越多奖池越大，赛前公示最终奖池。</li>
       </ul>
     </div>
@@ -990,6 +1002,7 @@ window.__CFG__ = {
         <li>比赛版本：<b data-cfg="version">DOTA1 6.83</b> · <span data-cfg="platform">16 平台</span></li>
         <li>冠名赞助：<b data-cfg="crownSponsor" data-default="待定">待定</b></li>
         <li>开赛日期：<b data-cfg="openDate">待定</b></li>
+        <li>报名费：<b><span data-cfg="entryFee" data-money>30</span> / 人</b> · 已报名 <b><span data-cfg="headcount">25</span></b> 人</li>
         <li>参赛对象：DOTA菜鸟欢乐群群友</li>
         <li>最终解释权归组委会所有。</li>
       </ul>
@@ -1065,6 +1078,7 @@ window.__CFG__ = {
       <div class="prize-track"><i style="--w:8%"></i></div>
     </div>
     <p class="prize-note">奖金根据 <b>赞助 + 报名费</b> 动态确定，赞助越多奖池越大；赛前公示最终奖池。个人奖项以全程数据统计为准。</p>
+    <p class="prize-note" style="margin-top:10px">当前奖池构成：赞助 <b>¥<span id="poolSponsor">1958</span></b> + 报名费 <b>¥<span id="poolEntry">750</span></b>（<span data-cfg="entryFee">30</span> 元 × <span data-cfg="headcount">25</span> 人）= <b>¥<span id="poolTotal">2708</span></b>；分配方案待定，赛前公示。</p>
   </div>
 
   <div class="status-note" style="margin-top:26px">
@@ -1330,6 +1344,15 @@ window.__CFG__ = {
     // 加群文案
     var joinGroup = document.getElementById("joinGroup");
     if (joinGroup) joinGroup.textContent = CFG.qqGroup ? ("QQ 群：" + CFG.qqGroup) : "群号将在筹备公告中公布";
+    // 奖池汇总：赞助合计 + 报名费合计（每人费用 × 人数），改配置自动重算
+    var sponsorTotal = (Array.isArray(CFG.sponsors) ? CFG.sponsors : []).reduce(function (sum, s) { return sum + (Number(s.amount) || 0); }, 0);
+    var entryTotal = (Number(CFG.entryFee) || 0) * (Number(CFG.headcount) || 0);
+    var poolTotal = sponsorTotal + entryTotal;
+    var setText = function (id, val) { var el = document.getElementById(id); if (el) el.textContent = String(val); };
+    setText("entryTotal", entryTotal);
+    setText("poolSponsor", sponsorTotal);
+    setText("poolEntry", entryTotal);
+    setText("poolTotal", poolTotal);
   }
 
   /* ---------- 赞助鸣谢（公开栏位不展示金额） ---------- */
