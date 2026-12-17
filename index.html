@@ -773,8 +773,10 @@ window.__CFG__ = {
   platform: "16 平台",
   year: "2026–2027",
 
-  /* —— 奖金：根据赞助金额确定；未定前填 "待定"，确定后填数字（如 800，全站自动带 ¥） —— */
-  prizes: { champ: "待定", second: "待定", third: "待定", ind: "待定", mvp: "待定" },
+  /* —— 奖金（第三届定稿） —— */
+  prizes: { champ: 1000, second: 600, third: 400, god: 88, rampage: 50, ghost: 66, assist: 50 },
+  openingBonus: 142,   // 开幕赛红包
+  reserve: 500,        // 储备
 
   /* —— 报名费与人数：奖池 = 赞助合计 + 每人费用 × 人数（改这里自动重算） —— */
   entryFee: 30,
@@ -788,6 +790,7 @@ window.__CFG__ = {
     { name: "f哥", amount: 1000, msg: "" },
     { name: "西瓦卷轴", amount: 199, msg: "" },
     { name: "阿七", amount: 666, msg: "" },
+    { name: "大牛牛", amount: 188, msg: "" },
     { name: "有希哥哥", amount: 5, msg: "" },
     { name: "阿超", amount: 88, msg: "" }
   ],
@@ -923,11 +926,10 @@ window.__CFG__ = {
       <div class="rule-ic">💰</div>
       <h4>奖金设置</h4>
       <ul>
-        <li><b>团队奖</b>：冠军 <b><span data-cfg="prizes.champ" data-money>待定</span></b> · 亚军 <b><span data-cfg="prizes.second" data-money>待定</span></b> · 季军 <b><span data-cfg="prizes.third" data-money>待定</span></b></li>
-        <li><b>个人奖</b>（每项 <span data-cfg="prizes.ind" data-money>待定</span>）：总助攻最多 · 总杀戮最多 · 总死亡数最多</li>
-        <li><b>总决赛 MVP</b>：<b><span data-cfg="prizes.mvp" data-money>待定</span></b></li>
+        <li><b>团队奖</b>：冠军 <b><span data-cfg="prizes.champ" data-money>1000</span></b> · 亚军 <b><span data-cfg="prizes.second" data-money>600</span></b> · 季军 <b><span data-cfg="prizes.third" data-money>400</span></b></li>
+        <li><b>个人奖</b>：神 <b><span data-cfg="prizes.god" data-money>88</span></b> · 暴走 <b><span data-cfg="prizes.rampage" data-money>50</span></b> · 超鬼 <b><span data-cfg="prizes.ghost" data-money>66</span></b> · 助攻 <b><span data-cfg="prizes.assist" data-money>50</span></b></li>
+        <li><b>开幕赛红包</b> <b><span data-cfg="openingBonus" data-money>142</span></b> · <b>储备</b> <b><span data-cfg="reserve" data-money>500</span></b></li>
         <li><b>报名费</b>：每人 <span data-cfg="entryFee" data-money>30</span> · 共 <span data-cfg="headcount">25</span> 人，合计 <b>¥<span id="entryTotal">750</span></b></li>
-        <li>奖金<b>根据赞助金额确定</b>，赞助越多奖池越大，赛前公示最终奖池。</li>
       </ul>
     </div>
 
@@ -1062,39 +1064,37 @@ window.__CFG__ = {
     </div>
   </div>
 
-  <!-- 奖金确定后：把配置区 prizes 改为数字，并按「冠军100% 亚军62% 季军37% 个人奖4% MVP6%」调整下方各 --w 比例 -->
   <div class="prize-show">
-    <div class="prize-title">奖金分配 · 待定（根据赞助金额确定）</div>
+    <div class="prize-title">奖金分配</div>
     <div class="prize-item">
-      <div class="prize-head"><span>🥇 冠军战队</span><b><span data-cfg="prizes.champ" data-money>待定</span></b></div>
-      <div class="prize-track"><i style="--w:8%"></i></div>
+      <div class="prize-head"><span>🥇 冠军战队</span><b><span data-cfg="prizes.champ" data-money>1000</span></b></div>
+      <div class="prize-track"><i style="--w:100%"></i></div>
     </div>
     <div class="prize-item">
-      <div class="prize-head"><span>🥈 亚军战队</span><b><span data-cfg="prizes.second" data-money>待定</span></b></div>
-      <div class="prize-track"><i style="--w:8%"></i></div>
+      <div class="prize-head"><span>🥈 亚军战队</span><b><span data-cfg="prizes.second" data-money>600</span></b></div>
+      <div class="prize-track"><i style="--w:60%"></i></div>
     </div>
     <div class="prize-item">
-      <div class="prize-head"><span>🥉 季军战队</span><b><span data-cfg="prizes.third" data-money>待定</span></b></div>
-      <div class="prize-track"><i style="--w:8%"></i></div>
+      <div class="prize-head"><span>🥉 季军战队</span><b><span data-cfg="prizes.third" data-money>400</span></b></div>
+      <div class="prize-track"><i style="--w:40%"></i></div>
     </div>
     <div class="prize-item">
-      <div class="prize-head"><span>🎯 总杀戮王</span><b><span data-cfg="prizes.ind" data-money>待定</span></b></div>
-      <div class="prize-track"><i style="--w:8%"></i></div>
+      <div class="prize-head"><span>⚔️ 神</span><b><span data-cfg="prizes.god" data-money>88</span></b></div>
+      <div class="prize-track"><i style="--w:9%"></i></div>
     </div>
     <div class="prize-item">
-      <div class="prize-head"><span>🤝 总助攻王</span><b><span data-cfg="prizes.ind" data-money>待定</span></b></div>
-      <div class="prize-track"><i style="--w:8%"></i></div>
+      <div class="prize-head"><span>💀 超鬼</span><b><span data-cfg="prizes.ghost" data-money>66</span></b></div>
+      <div class="prize-track"><i style="--w:7%"></i></div>
     </div>
     <div class="prize-item">
-      <div class="prize-head"><span>💀 总死亡王</span><b><span data-cfg="prizes.ind" data-money>待定</span></b></div>
-      <div class="prize-track"><i style="--w:8%"></i></div>
+      <div class="prize-head"><span>🔥 暴走</span><b><span data-cfg="prizes.rampage" data-money>50</span></b></div>
+      <div class="prize-track"><i style="--w:5%"></i></div>
     </div>
     <div class="prize-item">
-      <div class="prize-head"><span>👑 总决赛 MVP</span><b><span data-cfg="prizes.mvp" data-money>待定</span></b></div>
-      <div class="prize-track"><i style="--w:8%"></i></div>
+      <div class="prize-head"><span>🤝 助攻</span><b><span data-cfg="prizes.assist" data-money>50</span></b></div>
+      <div class="prize-track"><i style="--w:5%"></i></div>
     </div>
-    <p class="prize-note">奖金根据 <b>赞助 + 报名费</b> 动态确定，赞助越多奖池越大；赛前公示最终奖池。个人奖项以全程数据统计为准。</p>
-    <p class="prize-note" style="margin-top:10px">当前奖池构成：赞助 <b>¥<span id="poolSponsor">1958</span></b> + 报名费 <b>¥<span id="poolEntry">750</span></b>（<span data-cfg="entryFee">30</span> 元 × <span data-cfg="headcount">25</span> 人）= <b>¥<span id="poolTotal">2708</span></b>；分配方案待定，赛前公示。</p>
+    <p class="prize-note">收支一览：收入 = 赞助 <b>¥<span id="poolSponsor">2146</span></b> + 报名费 <b>¥<span id="poolEntry">750</span></b>（<span data-cfg="entryFee">30</span> 元 × <span data-cfg="headcount">25</span> 人）= <b>¥<span id="poolTotal">2896</span></b>；支出 = 奖金 <b>¥<span id="prizeTotal">2254</span></b> + 开幕赛红包 <b>¥<span data-cfg="openingBonus" data-money>142</span></b> + 储备 <b>¥<span data-cfg="reserve" data-money>500</span></b> = <b>¥<span id="expenseTotal">2896</span></b>。</p>
   </div>
 
   <div class="status-note" style="margin-top:26px">
@@ -1369,6 +1369,11 @@ window.__CFG__ = {
     setText("poolSponsor", sponsorTotal);
     setText("poolEntry", entryTotal);
     setText("poolTotal", poolTotal);
+    // 奖金与支出合计
+    var p = CFG.prizes || {};
+    var prizeTotal = (Number(p.champ)||0)+(Number(p.second)||0)+(Number(p.third)||0)+(Number(p.god)||0)+(Number(p.rampage)||0)+(Number(p.ghost)||0)+(Number(p.assist)||0);
+    setText("prizeTotal", prizeTotal);
+    setText("expenseTotal", prizeTotal + (Number(CFG.openingBonus)||0) + (Number(CFG.reserve)||0));
   }
 
   /* ---------- 赞助鸣谢（公开栏位不展示金额） ---------- */
