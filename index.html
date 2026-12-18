@@ -765,10 +765,10 @@ body::before{
 window.__CFG__ = {
   /* —— 基础信息 —— */
   editionLabel: "第 三 届",
-  openDate: "待定",                       // 例："2027年2月14日"；填"待定"则全站显示待定
+  openDate: "2026年12月17日",             // 例："2027年2月14日"；填"待定"则全站显示待定
   crownSponsor: "f哥",                     // 冠名赞助商昵称（当前为赞助榜首）；留空显示"虚位以待"
   crownTitle: "",                         // 冠名赛事全称，例："F哥一夜七次郎邀请赛"
-  statusText: "第三届 · 5 队集结完毕 · 积分赛规则已定稿 · 开赛日期待定",
+  statusText: "第三届 · 积分赛开赛中 · 揭幕战 镇山河 2-0 超神队",
   version: "DOTA1 6.83",
   platform: "16 平台",
   year: "2026–2027",
@@ -811,6 +811,7 @@ window.__CFG__ = {
 
   /* —— 筹备动态 —— */
   news: [
+    { date: "2026.12.18", title: "揭幕战：镇山河 2-0 超神队", text: "2026/12/17 晚，第三届积分赛揭幕战开打，镇山河队 2-0 击败超神队，拿下赛季首胜。积分榜与对阵矩阵已更新。" },
     { date: "2026.12.17", title: "五队集结 · 积分赛规则定稿", text: "第三届 5 支战队集结完毕（励志少年队 / 河蟹第一队 / 七武海队 / 超神队 / 镇山河队）。积分赛规则定稿：5 队单循环共 10 场、4 周自由排完，约赛制 + 签到扣分 + 豁免权详见「赛制·奖金」。" },
     { date: "2026.12.16", title: "赞助榜开启 · f哥冠名第三届", text: "f哥以 1000 元领跑第三届赞助榜，成为本届冠名赞助商。报名费每人 30 元、已报名 25 人，奖池随赞助持续增长。" },
     { date: "2026.12.14", title: "第三届「不朽杯」筹备启动", text: "DOTA菜鸟欢乐群宣布筹备第三届不朽杯，继续落地 16 平台，经典 DOTA1 6.83 版本。" },
@@ -1110,7 +1111,7 @@ window.__CFG__ = {
     <h2 class="section-title">积分赛战况</h2>
     <span class="ornament">❖</span>
   </div>
-  <p class="section-note">第三届尚未开赛 · <b>积分榜虚位以待</b>。开赛后本页将实时更新积分榜、对阵矩阵与淘汰赛战况。</p>
+  <p class="section-note">第三届积分赛已开赛 · 战报截至 <b>2026/12/17</b>（1 场 · 2 小局）。揭幕战：<b>镇山河 2-0 超神队</b>。</p>
 
   <style>
     .block-title{font-family:var(--font-title);font-weight:700;color:var(--gold-bright);font-size:22px;letter-spacing:.1em;margin:38px 0 16px;text-align:center;text-shadow:0 2px 0 #4a3210;display:block}
@@ -1163,11 +1164,45 @@ window.__CFG__ = {
     @media (max-width:880px){.mm-svg{min-width:900px}}
   </style>
 
-  <div class="tbd-grid">
-    <div class="tbd-card"><span class="tbd-badge">开赛后更新</span><h4>📊 积分榜</h4><p>BO2 积分实时排名 · 胜 2-0 得 2 分 · 平 1-1 各得 1 分</p></div>
-    <div class="tbd-card"><span class="tbd-badge">开赛后更新</span><h4>🗓 对阵矩阵</h4><p>单循环对阵比分总览 · 绿=胜 红=负 蓝=平</p></div>
-    <div class="tbd-card"><span class="tbd-badge">开赛后更新</span><h4>🏅 淘汰赛战况</h4><p>积分前 4 名双败淘汰 · 总决赛 BO5</p></div>
-    <div class="tbd-card"><span class="tbd-badge">开赛后更新</span><h4>📋 小局数据</h4><p>逐场比分与裁判记录 · 全程存档</p></div>
+  <div class="section-header"><h3 class="block-title">积分榜</h3></div>
+  <table class="standings-table">
+    <thead><tr><th>排名</th><th style="text-align:left">战队</th><th>场次</th><th>胜(2-0)</th><th>平(1-1)</th><th>负(0-2)</th><th>积分</th></tr></thead>
+    <tbody>
+      <tr class="lead"><td class="rank-num">1</td><td class="team-name">镇山河队</td><td>1</td><td class="w">1</td><td class="d">0</td><td class="l">0</td><td class="pts">2</td></tr>
+      <tr><td class="rank-num">2</td><td class="team-name">励志少年队</td><td>0</td><td class="w">0</td><td class="d">0</td><td class="l">0</td><td class="pts">0</td></tr>
+      <tr><td class="rank-num">3</td><td class="team-name">河蟹第一队</td><td>0</td><td class="w">0</td><td class="d">0</td><td class="l">0</td><td class="pts">0</td></tr>
+      <tr><td class="rank-num">4</td><td class="team-name">七武海队</td><td>0</td><td class="w">0</td><td class="d">0</td><td class="l">0</td><td class="pts">0</td></tr>
+      <tr><td class="rank-num">5</td><td class="team-name">超神队</td><td>1</td><td class="w">0</td><td class="d">0</td><td class="l">1</td><td class="pts">0</td></tr>
+    </tbody>
+  </table>
+  <p class="matrix-note" style="margin-top:10px">注：同分暂按报名顺序排列，最终名次以 4 周积分赛结束为准。</p>
+
+  <div class="section-header"><h3 class="block-title">对阵矩阵</h3><p class="matrix-note">单元格为「行队视角」比分 · 绿=胜 红=负 蓝=平 · 待赛=尚未交手</p></div>
+  <div class="matrix-wrap">
+    <table class="matrix-table">
+      <thead><tr><th></th><th>励志</th><th>河蟹</th><th>七武海</th><th>超神</th><th>镇山河</th></tr></thead>
+      <tbody>
+        <tr><th>励志</th><td class="diag">—</td><td class="tbd">待赛</td><td class="tbd">待赛</td><td class="tbd">待赛</td><td class="tbd">待赛</td></tr>
+        <tr><th>河蟹</th><td class="tbd">待赛</td><td class="diag">—</td><td class="tbd">待赛</td><td class="tbd">待赛</td><td class="tbd">待赛</td></tr>
+        <tr><th>七武海</th><td class="tbd">待赛</td><td class="tbd">待赛</td><td class="diag">—</td><td class="tbd">待赛</td><td class="tbd">待赛</td></tr>
+        <tr><th>超神</th><td class="tbd">待赛</td><td class="tbd">待赛</td><td class="tbd">待赛</td><td class="diag">—</td><td class="lose">0-2</td></tr>
+        <tr><th>镇山河</th><td class="tbd">待赛</td><td class="tbd">待赛</td><td class="tbd">待赛</td><td class="win">2-0</td><td class="diag">—</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="section-header"><h3 class="block-title">已赛场次</h3></div>
+  <div class="match-list">
+    <div class="match-row">
+      <span class="m-date">12/17</span>
+      <span class="m-teams"><span class="win">镇山河队</span> vs 超神队</span>
+      <span class="m-score win">2-0</span>
+    </div>
+  </div>
+
+  <div class="tbd-grid" style="margin-top:30px">
+    <div class="tbd-card"><span class="tbd-badge">待更新</span><h4>🏅 淘汰赛战况</h4><p>积分赛结束后产生 4 强（积分前 4 名）进入双败淘汰赛</p></div>
+    <div class="tbd-card"><span class="tbd-badge">整理中</span><h4>📋 小局数据</h4><p>揭幕战 2 小局已记录，逐人 KDA / 伤害数据整理中</p></div>
   </div>
 
   <div class="section-header"><h3 class="block-title">淘汰赛 · 4 队双败流程预告</h3><p class="matrix-note">积分赛前 4 名晋级（队名待开赛产生）· 第 1/2 名胜者组 · 第 3/4 名败者组 · 总决赛 BO5</p></div>
@@ -1193,7 +1228,7 @@ window.__CFG__ = {
     <h2 class="section-title">对战分析</h2>
     <span class="ornament">❖</span>
   </div>
-  <p class="section-note">第三届开赛后，本板块将延续第二届的完整数据复盘：<b>数据洞察 / 选手天梯 / 分档点评 / 超鬼榜 / 队伍战力</b>。</p>
+  <p class="section-note">第三届已开赛（揭幕战 1 场 · 2 小局），本板块将延续第二届的完整数据复盘：<b>数据洞察 / 选手天梯 / 分档点评 / 超鬼榜 / 队伍战力</b>。</p>
 
   <div class="tbd-grid" style="max-width:1180px;margin:0 auto">
     <div class="tbd-card"><span class="tbd-badge">开赛后更新</span><h4>⚔️ 数据洞察</h4><p>极值数据榜 · 单场击杀/伤害/助攻天花板</p></div>
@@ -1238,7 +1273,7 @@ window.__CFG__ = {
     <h2 class="section-title">参赛队员</h2>
     <span class="ornament">❖</span>
   </div>
-  <p class="section-note">第三届 <b>5 支战队已集结完毕</b>（共 25 名队员），积分赛即将开打。</p>
+  <p class="section-note">第三届 <b>5 支战队已集结完毕</b>（共 25 名队员），积分赛已开打 · 揭幕战镇山河 2-0 超神队。</p>
 
   <style>
     .team-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(340px,1fr)); gap:20px; margin-top:16px; }
