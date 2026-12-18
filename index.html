@@ -1228,13 +1228,86 @@ window.__CFG__ = {
     <h2 class="section-title">对战分析</h2>
     <span class="ornament">❖</span>
   </div>
-  <p class="section-note">第三届已开赛（揭幕战 1 场 · 2 小局），本板块将延续第二届的完整数据复盘：<b>数据洞察 / 选手天梯 / 分档点评 / 超鬼榜 / 队伍战力</b>。</p>
+  <p class="section-note">第三届已开赛（揭幕战 1 场 · 2 小局）—— 揭幕战复盘已上线；后续将延续第二届的完整数据复盘：<b>数据洞察 / 选手天梯 / 分档点评 / 超鬼榜 / 队伍战力</b>。</p>
+
+  <style>
+    .recap{max-width:1000px;margin:26px auto 0;padding:0 20px}
+    .recap-top{text-align:center;position:relative;background:radial-gradient(circle at 50% 0%,rgba(212,175,55,.16),transparent 65%),linear-gradient(180deg,#241a10,#140e08);border:1px solid var(--gold);border-radius:16px;padding:22px 20px;box-shadow:0 0 28px rgba(212,175,55,.22),inset 0 0 24px rgba(0,0,0,.6)}
+    .recap-date{display:inline-block;font-family:var(--font-hud);font-size:9px;color:var(--rune);border:1px solid rgba(95,176,200,.35);border-radius:4px;padding:4px 9px;letter-spacing:1px}
+    .recap-body{display:flex;align-items:center;justify-content:center;gap:18px;flex-wrap:wrap;margin-top:12px}
+    .recap-team{font-family:var(--font-cn);font-weight:700;font-size:clamp(22px,3.2vw,30px);color:var(--gold-bright);letter-spacing:.08em}
+    .recap-score{font-family:var(--font-title);font-weight:900;font-size:clamp(30px,5vw,44px);color:var(--gold-bright);text-shadow:0 0 18px rgba(212,175,55,.5);line-height:1}
+    .recap-sub{color:var(--parch-dim);font-size:13px;margin-top:10px;letter-spacing:.05em}
+    .recap-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:16px}
+    .recap-game{background:linear-gradient(180deg,var(--panel-2),var(--panel));border:1px solid var(--gold-dim);border-radius:10px;padding:18px 18px 14px;box-shadow:inset 0 0 14px rgba(0,0,0,.5)}
+    .recap-game h4{font-family:var(--font-cn);font-weight:700;color:var(--gold-bright);font-size:17px;margin-bottom:10px}
+    .recap-game ul{list-style:none;display:flex;flex-direction:column;gap:7px}
+    .recap-game li{font-size:13px;color:var(--parch);line-height:1.65;padding-left:14px;position:relative}
+    .recap-game li::before{content:"◆";position:absolute;left:0;top:0;font-size:9px;color:var(--gold-dim);line-height:2.2}
+    .recap-game li b{color:var(--gold-bright)}
+    .recap-mvp{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:14px}
+    .recap-chip{font-size:13px;font-weight:700;color:var(--parch);background:rgba(0,0,0,.32);border:1px solid var(--gold-dim);border-radius:20px;padding:5px 14px}
+    .recap-chip b{color:var(--gold-bright)}
+    .recap-notes{margin-top:14px;background:rgba(12,9,7,.55);border:1px solid rgba(212,175,55,.25);border-radius:10px;padding:16px 18px}
+    .recap-notes h4{font-family:var(--font-cn);color:var(--gold-bright);font-size:16px;margin-bottom:8px}
+    .recap-notes ul{list-style:none;display:flex;flex-direction:column;gap:7px}
+    .recap-notes li{font-size:14px;color:var(--parch);line-height:1.7;padding-left:16px;position:relative}
+    .recap-notes li::before{content:"▸";position:absolute;left:0;color:var(--gold)}
+    .recap-notes li b{color:var(--gold-bright)}
+    @media (max-width:720px){.recap-grid{grid-template-columns:1fr}}
+  </style>
+
+  <div class="recap">
+    <div class="recap-top">
+      <span class="recap-date">2026.12.17 · BO2</span>
+      <div class="recap-body">
+        <span class="recap-team">镇山河</span>
+        <span class="recap-score">2 : 0</span>
+        <span class="recap-team">超神队</span>
+      </div>
+      <div class="recap-sub">揭幕战 · 31:28 / 52:35 · 镇山河 2-0 超神队 · 积分 +2 领跑</div>
+    </div>
+    <div class="recap-grid">
+      <div class="recap-game">
+        <h4>第一局 · 31 分钟速通</h4>
+        <ul>
+          <li><b>孤星 11/0/2</b>（48% 参团）· 输出 14373（30.8%）· 零死亡 MVP</li>
+          <li><b>禄神 8/3/3</b> · 输出 14084（30.2%）· 双核同时 30%+</li>
+          <li>超神队：<b>橙子 4/7/3</b>（30.8%）SVP，其余四人 9.1%~24.5%</li>
+          <li>人头 27:12 · 推塔伤害 14329 : 489</li>
+        </ul>
+      </div>
+      <div class="recap-game">
+        <h4>第二局 · 52 分钟长痛</h4>
+        <ul>
+          <li><b>孤星 12/1/15</b>（75% 参团）· 输出 34872（37%）· 两局 MVP</li>
+          <li><b>禄神 14/6/10</b> · 输出 28499（30.2%）</li>
+          <li><b>熊神 4/6/17</b> · 治疗 20006，一个人奶出两个奶妈的量</li>
+          <li>超神队：<b>橙子 11/8/5</b>（36.3% 输出 + 17851 治疗）SVP；<b>阿超</b> 21137 经济仅 26.7% 输出</li>
+          <li>人头 35:26 · 推塔伤害 18540 : 1807</li>
+        </ul>
+      </div>
+    </div>
+    <div class="recap-mvp">
+      <span class="recap-chip">👑 两局 MVP：<b>孤星</b></span>
+      <span class="recap-chip">🛡 两局 SVP：<b>橙子</b></span>
+    </div>
+    <div class="recap-notes">
+      <h4>⚔ 犀利点评</h4>
+      <ul>
+        <li><b>镇山河赢在结构</b>：两局都是孤星+禄神双核各交 30%+ 输出；孤星两局仅 1 死，参团率拉到 75%。</li>
+        <li><b>超神只靠一个人</b>：两局输出重担几乎全压在橙子身上（30.8% / 36.3%），不补第二个输出点还会被同样节奏按着打。</li>
+        <li><b>阿超的钱没变成伤害</b>：第二局 21137 经济全队第一，伤害占比只有 26.7%，发育转化率不达标。</li>
+        <li><b>纯洁的dota 必须回炉</b>：第二局 52 分钟 10 死、3.3% 输出、23% 参团率，等于 5v4 打了一整局。</li>
+      </ul>
+    </div>
+  </div>
 
   <div class="tbd-grid" style="max-width:1180px;margin:0 auto">
-    <div class="tbd-card"><span class="tbd-badge">开赛后更新</span><h4>⚔️ 数据洞察</h4><p>极值数据榜 · 单场击杀/伤害/助攻天花板</p></div>
-    <div class="tbd-card"><span class="tbd-badge">开赛后更新</span><h4>🏆 选手天梯</h4><p>全员综合 KDA 排名 · 胜率与 MVP/SVP</p></div>
-    <div class="tbd-card"><span class="tbd-badge">开赛后更新</span><h4>🗂 分档点评</h4><p>S/A/B/C/D 多维定档 · 选手逐人锐评</p></div>
-    <div class="tbd-card"><span class="tbd-badge">开赛后更新</span><h4>💀 超鬼榜</h4><p>死亡数据趣榜 · 队伍战力对比</p></div>
+    <div class="tbd-card"><span class="tbd-badge">数据整理中</span><h4>⚔️ 数据洞察</h4><p>极值数据榜 · 单场击杀/伤害/助攻天花板</p></div>
+    <div class="tbd-card"><span class="tbd-badge">数据整理中</span><h4>🏆 选手天梯</h4><p>全员综合 KDA 排名 · 胜率与 MVP/SVP</p></div>
+    <div class="tbd-card"><span class="tbd-badge">数据整理中</span><h4>🗂 分档点评</h4><p>S/A/B/C/D 多维定档 · 选手逐人锐评</p></div>
+    <div class="tbd-card"><span class="tbd-badge">数据整理中</span><h4>💀 超鬼榜</h4><p>死亡数据趣榜 · 队伍战力对比</p></div>
   </div>
 
   <div class="status-note" style="max-width:880px;margin:26px auto 60px">
