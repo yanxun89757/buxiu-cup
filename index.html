@@ -811,7 +811,7 @@ window.__CFG__ = {
 
   /* —— 筹备动态 —— */
   news: [
-    { date: "2026.12.21", title: "规则补充：同分按总击杀排名 · 赛前 4 小时可无责取消", text: "积分相同时，按积分赛队伍总击杀数排名；队长完成约赛、组委会发布赛事通知后，比赛开始前 4 小时可无责取消。" },
+    { date: "2026.12.21", title: "规则补充：同分看总击杀 · 末位淘汰 · 赛前 4 小时可无责取消", text: "积分相同时，按积分赛队伍总击杀数排名；积分赛最后 1 名直接淘汰，前 4 名进入双败淘汰赛；队长完成约赛、组委会发布赛事通知后，比赛开始前 4 小时可无责取消。" },
     { date: "2026.12.18", title: "揭幕战：镇山河 2-0 超神队", text: "2026/12/17 晚，第三届积分赛揭幕战开打，镇山河队 2-0 击败超神队，拿下赛季首胜。积分榜与对阵矩阵已更新。" },
     { date: "2026.12.17", title: "五队集结 · 积分赛规则定稿", text: "第三届 5 支战队集结完毕（励志少年队 / 河蟹第一队 / 七武海队 / 超神队 / 镇山河队）。积分赛规则定稿：5 队单循环共 10 场、4 周自由排完，约赛制 + 签到扣分 + 豁免权详见「赛制·奖金」。" },
     { date: "2026.12.16", title: "赞助榜开启 · f哥冠名第三届", text: "f哥以 1000 元领跑第三届赞助榜，成为本届冠名赞助商。报名费每人 30 元、已报名 25 人，奖池随赞助持续增长。" },
@@ -1056,7 +1056,7 @@ window.__CFG__ = {
       <div class="rule-ic">🏅</div>
       <h4>淘汰赛（双败）</h4>
       <ul>
-        <li>积分赛结束，<b>积分最后 2 名直接淘汰</b>。</li>
+        <li>积分赛结束，<b>积分最后 1 名（第 5 名）直接淘汰</b>。</li>
         <li>积分 <b>前 4 名</b> 进入双败淘汰赛（按积分种子 ①1名 ②2名 ③3名 ④4名）。</li>
       </ul>
       <div class="bracket-mini">
@@ -1204,23 +1204,23 @@ window.__CFG__ = {
   </div>
 
   <div class="tbd-grid" style="margin-top:30px">
-    <div class="tbd-card"><span class="tbd-badge">待更新</span><h4>🏅 淘汰赛战况</h4><p>积分赛结束后产生 4 强（积分前 4 名）进入双败淘汰赛</p></div>
+    <div class="tbd-card"><span class="tbd-badge">待更新</span><h4>🏅 淘汰赛战况</h4><p>积分赛最后 1 名淘汰，前 4 名进入双败淘汰赛</p></div>
     <div class="tbd-card"><span class="tbd-badge">整理中</span><h4>📋 小局数据</h4><p>揭幕战 2 小局已记录，逐人 KDA / 伤害数据整理中</p></div>
   </div>
 
-  <div class="section-header"><h3 class="block-title">淘汰赛 · 4 队双败流程预告</h3><p class="matrix-note">积分赛前 4 名晋级（队名待开赛产生）· 第 1/2 名胜者组 · 第 3/4 名败者组 · 总决赛 BO5</p></div>
+  <div class="section-header"><h3 class="block-title">淘汰赛 · 4 队双败流程预告</h3><p class="matrix-note">积分赛前 4 名晋级、末 1 名淘汰（队名待开赛产生）· 第 1/2 名胜者组 · 第 3/4 名败者组 · 总决赛 BO5</p></div>
   <div id="bracketRoot" class="bracket-root">
     <div class="bracket-empty">淘汰赛流程图加载中…</div>
   </div>
 
   <div class="status-note" style="margin-top:26px">
     <span class="status-dot"></span>
-    <b>积分规则</b>：BO2 胜(2-0)得 2 分 · 平(1-1)各得 1 分 · 负(0-2)得 0 分；积分相同时按队伍总击杀数排名。积分前 4 名进入双败淘汰赛。
+    <b>积分规则</b>：BO2 胜(2-0)得 2 分 · 平(1-1)各得 1 分 · 负(0-2)得 0 分；积分相同时按队伍总击杀数排名。积分前 4 名进入双败淘汰赛，最后 1 名（第 5 名）直接淘汰。
   </div>
 
   <div class="status-note" style="margin-top:14px">
     <span class="status-dot" style="background:#e8c879"></span>
-    <b>淘汰赛怎么打</b>：积分赛前 4 名晋级。<em>胜者组</em>由第 1、2 名组成，直接进行<em>胜者组决赛</em>，胜者直通总决赛、败者落入败者组决赛；<em>败者组</em>由第 3、4 名组成，先打<em>败者组半决赛</em>，胜者进入败者组决赛、败者即殿军。<em>败者组决赛</em>由「胜者组决赛败者」对阵「败者组半决赛胜者」，胜者晋级总决赛、败者即季军。最终<em>总决赛 BO5</em> 由「胜者组冠军」与「败者组冠军」会师，一决总冠军。
+    <b>淘汰赛怎么打</b>：积分赛前 4 名晋级，最后 1 名淘汰。<em>胜者组</em>由第 1、2 名组成，直接进行<em>胜者组决赛</em>，胜者直通总决赛、败者落入败者组决赛；<em>败者组</em>由第 3、4 名组成，先打<em>败者组半决赛</em>，胜者进入败者组决赛、败者即殿军。<em>败者组决赛</em>由「胜者组决赛败者」对阵「败者组半决赛胜者」，胜者晋级总决赛、败者即季军。最终<em>总决赛 BO5</em> 由「胜者组冠军」与「败者组冠军」会师，一决总冠军。
   </div>
 </section>
 
@@ -1640,7 +1640,7 @@ window.__CFG__ = {
     svg.push('<rect x="0" y="0" width="' + W + '" height="' + H + '" rx="16" fill="url(#mmBg3)"/>');
 
     svg.push('<text x="' + (W / 2) + '" y="36" text-anchor="middle" font-size="20" font-weight="900" fill="#f0dca0" letter-spacing="4">淘汰赛怎么打 · 4 队双败淘汰制</text>');
-    svg.push('<text x="' + (W / 2) + '" y="62" text-anchor="middle" font-size="13" fill="#8a745a" letter-spacing="1">积分赛前 4 名晋级（第三届队名待定）· 第 1/2 名胜者组 · 第 3/4 名败者组 · 输两场才出局 · 总决赛 BO5</text>');
+    svg.push('<text x="' + (W / 2) + '" y="62" text-anchor="middle" font-size="13" fill="#8a745a" letter-spacing="1">积分赛前 4 名晋级、末 1 名淘汰（第三届队名待定）· 第 1/2 名胜者组 · 第 3/4 名败者组 · 输两场才出局 · 总决赛 BO5</text>');
 
     var gold = "rgba(232,200,121,.8)";
     var red = "rgba(201,106,90,.7)";
