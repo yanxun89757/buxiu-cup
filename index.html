@@ -811,6 +811,7 @@ window.__CFG__ = {
 
   /* —— 筹备动态 —— */
   news: [
+    { date: "2026.12.22", title: "12/21 积分赛：励志少年队 1-1 河蟹第一队", text: "2026/12/21 晚，励志少年队与河蟹第一队各胜一局战成 1-1，双方各得 1 分。两局总击杀 51:45，励志少年队凭总击杀数在同分排名中占先。" },
     { date: "2026.12.21", title: "规则补充：同分看总击杀 · 末位淘汰 · 赛前 4 小时可无责取消", text: "积分相同时，按积分赛队伍总击杀数排名；积分赛最后 1 名直接淘汰，前 4 名进入双败淘汰赛；队长完成约赛、组委会发布赛事通知后，比赛开始前 4 小时可无责取消。" },
     { date: "2026.12.18", title: "揭幕战：镇山河 2-0 超神队", text: "2026/12/17 晚，第三届积分赛揭幕战开打，镇山河队 2-0 击败超神队，拿下赛季首胜。积分榜与对阵矩阵已更新。" },
     { date: "2026.12.17", title: "五队集结 · 积分赛规则定稿", text: "第三届 5 支战队集结完毕（励志少年队 / 河蟹第一队 / 七武海队 / 超神队 / 镇山河队）。积分赛规则定稿：5 队单循环共 10 场、4 周自由排完，约赛制 + 签到扣分 + 豁免权详见「赛制·奖金」。" },
@@ -1114,7 +1115,7 @@ window.__CFG__ = {
     <h2 class="section-title">积分赛战况</h2>
     <span class="ornament">❖</span>
   </div>
-  <p class="section-note">第三届积分赛已开赛 · 战报截至 <b>2026/12/17</b>（1 场 · 2 小局）。揭幕战：<b>镇山河 2-0 超神队</b>。</p>
+  <p class="section-note">第三届积分赛已开赛 · 战报截至 <b>2026/12/21</b>（2 场 · 4 小局）。揭幕战：<b>镇山河 2-0 超神队</b>；12/21：<b>励志少年队 1-1 河蟹第一队</b>。</p>
 
   <style>
     .block-title{font-family:var(--font-title);font-weight:700;color:var(--gold-bright);font-size:22px;letter-spacing:.1em;margin:38px 0 16px;text-align:center;text-shadow:0 2px 0 #4a3210;display:block}
@@ -1169,13 +1170,13 @@ window.__CFG__ = {
 
   <div class="section-header"><h3 class="block-title">积分榜</h3></div>
   <table class="standings-table">
-    <thead><tr><th>排名</th><th style="text-align:left">战队</th><th>场次</th><th>胜(2-0)</th><th>平(1-1)</th><th>负(0-2)</th><th>积分</th></tr></thead>
+    <thead><tr><th>排名</th><th style="text-align:left">战队</th><th>场次</th><th>总击杀</th><th>胜(2-0)</th><th>平(1-1)</th><th>负(0-2)</th><th>积分</th></tr></thead>
     <tbody>
-      <tr class="lead"><td class="rank-num">1</td><td class="team-name">镇山河队</td><td>1</td><td class="w">1</td><td class="d">0</td><td class="l">0</td><td class="pts">2</td></tr>
-      <tr><td class="rank-num">2</td><td class="team-name">励志少年队</td><td>0</td><td class="w">0</td><td class="d">0</td><td class="l">0</td><td class="pts">0</td></tr>
-      <tr><td class="rank-num">3</td><td class="team-name">河蟹第一队</td><td>0</td><td class="w">0</td><td class="d">0</td><td class="l">0</td><td class="pts">0</td></tr>
-      <tr><td class="rank-num">4</td><td class="team-name">七武海队</td><td>0</td><td class="w">0</td><td class="d">0</td><td class="l">0</td><td class="pts">0</td></tr>
-      <tr><td class="rank-num">5</td><td class="team-name">超神队</td><td>1</td><td class="w">0</td><td class="d">0</td><td class="l">1</td><td class="pts">0</td></tr>
+      <tr class="lead"><td class="rank-num">1</td><td class="team-name">镇山河队</td><td>1</td><td>62</td><td class="w">1</td><td class="d">0</td><td class="l">0</td><td class="pts">2</td></tr>
+      <tr><td class="rank-num">2</td><td class="team-name">励志少年队</td><td>1</td><td>51</td><td class="w">0</td><td class="d">1</td><td class="l">0</td><td class="pts">1</td></tr>
+      <tr><td class="rank-num">3</td><td class="team-name">河蟹第一队</td><td>1</td><td>45</td><td class="w">0</td><td class="d">1</td><td class="l">0</td><td class="pts">1</td></tr>
+      <tr><td class="rank-num">4</td><td class="team-name">超神队</td><td>1</td><td>38</td><td class="w">0</td><td class="d">0</td><td class="l">1</td><td class="pts">0</td></tr>
+      <tr><td class="rank-num">5</td><td class="team-name">七武海队</td><td>0</td><td>0</td><td class="w">0</td><td class="d">0</td><td class="l">0</td><td class="pts">0</td></tr>
     </tbody>
   </table>
   <p class="matrix-note" style="margin-top:10px">注：同分时按积分赛队伍总击杀数排名，最终名次以 4 周积分赛结束为准。</p>
@@ -1185,8 +1186,8 @@ window.__CFG__ = {
     <table class="matrix-table">
       <thead><tr><th></th><th>励志</th><th>河蟹</th><th>七武海</th><th>超神</th><th>镇山河</th></tr></thead>
       <tbody>
-        <tr><th>励志</th><td class="diag">—</td><td class="tbd">待赛</td><td class="tbd">待赛</td><td class="tbd">待赛</td><td class="tbd">待赛</td></tr>
-        <tr><th>河蟹</th><td class="tbd">待赛</td><td class="diag">—</td><td class="tbd">待赛</td><td class="tbd">待赛</td><td class="tbd">待赛</td></tr>
+        <tr><th>励志</th><td class="diag">—</td><td class="draw">1-1</td><td class="tbd">待赛</td><td class="tbd">待赛</td><td class="tbd">待赛</td></tr>
+        <tr><th>河蟹</th><td class="draw">1-1</td><td class="diag">—</td><td class="tbd">待赛</td><td class="tbd">待赛</td><td class="tbd">待赛</td></tr>
         <tr><th>七武海</th><td class="tbd">待赛</td><td class="tbd">待赛</td><td class="diag">—</td><td class="tbd">待赛</td><td class="tbd">待赛</td></tr>
         <tr><th>超神</th><td class="tbd">待赛</td><td class="tbd">待赛</td><td class="tbd">待赛</td><td class="diag">—</td><td class="lose">0-2</td></tr>
         <tr><th>镇山河</th><td class="tbd">待赛</td><td class="tbd">待赛</td><td class="tbd">待赛</td><td class="win">2-0</td><td class="diag">—</td></tr>
@@ -1201,11 +1202,16 @@ window.__CFG__ = {
       <span class="m-teams"><span class="win">镇山河队</span> vs 超神队</span>
       <span class="m-score win">2-0</span>
     </div>
+    <div class="match-row">
+      <span class="m-date">12/21</span>
+      <span class="m-teams">励志少年队 vs 河蟹第一队</span>
+      <span class="m-score draw">1-1</span>
+    </div>
   </div>
 
   <div class="tbd-grid" style="margin-top:30px">
     <div class="tbd-card"><span class="tbd-badge">待更新</span><h4>🏅 淘汰赛战况</h4><p>积分赛最后 1 名淘汰，前 4 名进入双败淘汰赛</p></div>
-    <div class="tbd-card"><span class="tbd-badge">整理中</span><h4>📋 小局数据</h4><p>揭幕战 2 小局已记录，逐人 KDA / 伤害数据整理中</p></div>
+    <div class="tbd-card"><span class="tbd-badge">整理中</span><h4>📋 小局数据</h4><p>已赛 2 场共 4 小局，逐人 KDA / 伤害数据整理中</p></div>
   </div>
 
   <div class="section-header"><h3 class="block-title">淘汰赛 · 4 队双败流程预告</h3><p class="matrix-note">积分赛前 4 名晋级、末 1 名淘汰（队名待开赛产生）· 第 1/2 名胜者组 · 第 3/4 名败者组 · 总决赛 BO5</p></div>
@@ -1231,7 +1237,7 @@ window.__CFG__ = {
     <h2 class="section-title">对战分析</h2>
     <span class="ornament">❖</span>
   </div>
-  <p class="section-note">第三届已开赛（揭幕战 1 场 · 2 小局）—— 揭幕战复盘已上线；后续将延续第二届的完整数据复盘：<b>数据洞察 / 选手天梯 / 分档点评 / 超鬼榜 / 队伍战力</b>。</p>
+  <p class="section-note">第三届已开赛（2 场 · 4 小局）—— 揭幕战复盘已上线；后续将延续第二届的完整数据复盘：<b>数据洞察 / 选手天梯 / 分档点评 / 超鬼榜 / 队伍战力</b>。</p>
 
   <style>
     .recap{max-width:1000px;margin:26px auto 0;padding:0 20px}
