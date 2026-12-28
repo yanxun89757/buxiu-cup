@@ -7,6 +7,7 @@ DOTA菜鸟欢乐群 · 第三届不朽杯官网（单文件版）。设计语言
 | 文件 | 说明 |
 | --- | --- |
 | `index.html` | 官网唯一页面，双击即可打开，也可丢到任意静态服务器 |
+| `tournament.json` | 给小程序云函数自动同步用的公开赛事快照（积分、赛程、队伍、状态文案、赞助等） |
 | `../preview-server.js` | 本地预览服务器（零依赖，Node 运行）：在上级目录执行 `node preview-server.js`，浏览器打开 <http://127.0.0.1:8777/> |
 | `reference_second.html`（上级目录） | 第二届官网源码，供参考对照 |
 
@@ -39,6 +40,14 @@ DOTA菜鸟欢乐群 · 第三届不朽杯官网（单文件版）。设计语言
 - **参赛队员**：战队卡片（空数据自动显示「报名中」空态）
 - **筹备动态**：新闻卡片（由配置区 `news` 数组渲染）
 - **加群**：群号可配置
+
+## 小程序自动读取
+
+`tournament.json` 是给微信小程序云函数读取的结构化快照，`schemaVersion: 1`。云函数 `tournament.get` 默认每分钟最多检查一次官网；小程序首页/赛事页下拉刷新会强制立即检查。官网读取失败、超时或快照不合法时，小程序继续显示上一份成功数据。
+
+**以后更新赛程/积分时，请把 `index.html` 里的积分榜、对阵矩阵、已赛场次和本文件一起更新，然后运行上级目录的 `.deploy/sync.ps1` 发布。** 该脚本会同时上传 `index.html`、`tournament.json` 和 `README.md`。不需要重新上传小程序云函数，也不需要重新提交小程序代码。
+
+`tournament.json` 需保留字段：`schemaVersion`、`id`、`type`、`dataAsOf`、`seedVersion`、`statusText`、`teams`、`fixtures`、`sponsors`、`rules`。已完赛场次 `status: "finished"`，`result` 包含 `homeScore/awayScore/homeKills/awayKills/recordedAt`。积分榜由小程序按 `rules` 和 `fixtures` 自动重算，无需在 JSON 里另写排名。
 
 ## 开赛后的更新路线
 
