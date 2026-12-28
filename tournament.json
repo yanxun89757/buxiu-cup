@@ -1,0 +1,289 @@
+{
+  "schemaVersion": 1,
+  "id": "third",
+  "type": "tournament",
+  "edition": "第三届",
+  "name": "不朽杯",
+  "fullName": "第三届不朽杯",
+  "subtitle": "DOTA菜鸟欢乐群 · 16平台 社群邀请赛",
+  "phase": "积分赛",
+  "statusText": "第三届 · 积分赛进行中 · 镇山河队 4 分领跑",
+  "platform": "16平台",
+  "version": "DOTA1 6.83",
+  "openDateText": "2026年12月17日",
+  "crownSponsor": "f哥",
+  "sponsors": [
+    {
+      "name": "f哥",
+      "amount": 1000,
+      "msg": ""
+    },
+    {
+      "name": "阿七",
+      "amount": 666,
+      "msg": ""
+    },
+    {
+      "name": "西瓦卷轴",
+      "amount": 199,
+      "msg": ""
+    },
+    {
+      "name": "大牛牛",
+      "amount": 188,
+      "msg": ""
+    },
+    {
+      "name": "阿超",
+      "amount": 88,
+      "msg": ""
+    },
+    {
+      "name": "有希哥哥",
+      "amount": 5,
+      "msg": ""
+    }
+  ],
+  "sponsorTotal": 2146,
+  "entryFee": 30,
+  "headcount": 25,
+  "prizes": {
+    "champ": 1000,
+    "second": 600,
+    "third": 400,
+    "god": 88,
+    "rampage": 50,
+    "ghost": 66,
+    "assist": 50
+  },
+  "rules": {
+    "winPoints": 2,
+    "drawPoints": 1,
+    "lossPoints": 0,
+    "bestOf": 2,
+    "promoted": 4,
+    "eliminated": 1
+  },
+  "teams": [
+    {
+      "id": "success",
+      "name": "成功人士队",
+      "short": "成功人士",
+      "note": "档位 S B B C D",
+      "captain": "F哥",
+      "members": [
+        "F哥",
+        "裤裆",
+        "夜色微凉",
+        "娜娜",
+        "关山难度"
+      ]
+    },
+    {
+      "id": "hexie",
+      "name": "河蟹第一队",
+      "short": "河蟹",
+      "note": "档位 S A B B D",
+      "captain": "K神",
+      "members": [
+        "K神",
+        "Mark王",
+        "唐1984",
+        "江浙野王",
+        "发哥"
+      ]
+    },
+    {
+      "id": "qiwuhai",
+      "name": "七武海队",
+      "short": "七武海",
+      "note": "档位 S A B C D",
+      "captain": "北海",
+      "members": [
+        "北海",
+        "阿七",
+        "西瓦卷轴",
+        "pt老陈",
+        "蓝色空间"
+      ]
+    },
+    {
+      "id": "chaoshen",
+      "name": "超神队",
+      "short": "超神",
+      "note": "档位 S B B C C",
+      "captain": "橙子",
+      "members": [
+        "橙子",
+        "阿超",
+        "天台",
+        "纯洁的dota",
+        "木华梨"
+      ]
+    },
+    {
+      "id": "zhenshanhe",
+      "name": "镇山河队",
+      "short": "镇山河",
+      "note": "档位 A A B C D",
+      "captain": "熊神",
+      "members": [
+        "熊神",
+        "禄神",
+        "孤星",
+        "小军军",
+        "有希哥哥"
+      ]
+    }
+  ],
+  "fixtures": [
+    {
+      "id": "fx_01",
+      "stage": "积分赛",
+      "bestOf": 2,
+      "home": "success",
+      "away": "hexie",
+      "status": "finished",
+      "scheduledAt": 1797858000000,
+      "scheduleNote": "",
+      "result": {
+        "homeScore": 1,
+        "awayScore": 1,
+        "homeKills": 51,
+        "awayKills": 45,
+        "recordedAt": 1797870600000,
+        "recordedByName": "官网数据快照"
+      }
+    },
+    {
+      "id": "fx_02",
+      "stage": "积分赛",
+      "bestOf": 2,
+      "home": "qiwuhai",
+      "away": "success",
+      "status": "finished",
+      "scheduledAt": 1798207320000,
+      "scheduleNote": "",
+      "result": {
+        "homeScore": 1,
+        "awayScore": 1,
+        "homeKills": 44,
+        "awayKills": 58,
+        "recordedAt": 1798212600000,
+        "recordedByName": "官网数据快照"
+      }
+    },
+    {
+      "id": "fx_03",
+      "stage": "积分赛",
+      "bestOf": 2,
+      "home": "success",
+      "away": "chaoshen",
+      "status": "pending",
+      "scheduledAt": null,
+      "scheduleNote": "",
+      "result": null
+    },
+    {
+      "id": "fx_04",
+      "stage": "积分赛",
+      "bestOf": 2,
+      "home": "zhenshanhe",
+      "away": "success",
+      "status": "pending",
+      "scheduledAt": null,
+      "scheduleNote": "",
+      "result": null
+    },
+    {
+      "id": "fx_05",
+      "stage": "积分赛",
+      "bestOf": 2,
+      "home": "hexie",
+      "away": "qiwuhai",
+      "status": "finished",
+      "scheduledAt": 1798030800000,
+      "scheduleNote": "",
+      "result": {
+        "homeScore": 2,
+        "awayScore": 0,
+        "homeKills": 118,
+        "awayKills": 76,
+        "recordedAt": 1798043400000,
+        "recordedByName": "官网数据快照"
+      }
+    },
+    {
+      "id": "fx_06",
+      "stage": "积分赛",
+      "bestOf": 2,
+      "home": "chaoshen",
+      "away": "hexie",
+      "status": "pending",
+      "scheduledAt": null,
+      "scheduleNote": "",
+      "result": null
+    },
+    {
+      "id": "fx_07",
+      "stage": "积分赛",
+      "bestOf": 2,
+      "home": "hexie",
+      "away": "zhenshanhe",
+      "status": "pending",
+      "scheduledAt": null,
+      "scheduleNote": "",
+      "result": null
+    },
+    {
+      "id": "fx_08",
+      "stage": "积分赛",
+      "bestOf": 2,
+      "home": "chaoshen",
+      "away": "qiwuhai",
+      "status": "pending",
+      "scheduledAt": null,
+      "scheduleNote": "",
+      "result": null
+    },
+    {
+      "id": "fx_09",
+      "stage": "积分赛",
+      "bestOf": 2,
+      "home": "qiwuhai",
+      "away": "zhenshanhe",
+      "status": "finished",
+      "scheduledAt": 1798293720000,
+      "scheduleNote": "",
+      "result": {
+        "homeScore": 0,
+        "awayScore": 2,
+        "homeKills": 45,
+        "awayKills": 65,
+        "recordedAt": 1798300200000,
+        "recordedByName": "官网数据快照"
+      }
+    },
+    {
+      "id": "fx_10",
+      "stage": "积分赛",
+      "bestOf": 2,
+      "home": "zhenshanhe",
+      "away": "chaoshen",
+      "status": "finished",
+      "scheduledAt": 1797508800000,
+      "scheduleNote": "",
+      "result": {
+        "homeScore": 2,
+        "awayScore": 0,
+        "homeKills": 62,
+        "awayKills": 38,
+        "recordedAt": 1797521400000,
+        "recordedByName": "官网数据快照"
+      }
+    }
+  ],
+  "dataAsOf": "2026-12-26",
+  "source": "第三届不朽杯官网",
+  "seedVersion": 4
+}
