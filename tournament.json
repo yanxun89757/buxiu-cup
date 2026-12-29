@@ -236,8 +236,8 @@
       "result": {
         "homeScore": 1,
         "awayScore": 1,
-        "homeKills": 57,
-        "awayKills": 63,
+          "homeKills": 57,
+          "awayKills": 69,
         "recordedAt": 1798470120000,
         "recordedByName": "官网数据快照"
       }
