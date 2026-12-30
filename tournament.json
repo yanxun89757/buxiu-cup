@@ -7,7 +7,7 @@
   "fullName": "第三届不朽杯",
   "subtitle": "DOTA菜鸟欢乐群 · 16平台 社群邀请赛",
   "phase": "积分赛",
-  "statusText": "第三届 · 积分赛进行中 · 镇山河队 5 分领跑",
+  "statusText": "第三届 · 积分赛进行中 · 镇山河队 7 分领跑",
   "platform": "16平台",
   "version": "DOTA1 6.83",
   "openDateText": "2026年12月17日",
@@ -190,10 +190,17 @@
       "bestOf": 2,
       "home": "zhenshanhe",
       "away": "success",
-      "status": "pending",
-      "scheduledAt": null,
+      "status": "finished",
+      "scheduledAt": 1798547812000,
       "scheduleNote": "",
-      "result": null
+      "result": {
+        "homeScore": 2,
+        "awayScore": 0,
+        "homeKills": 66,
+        "awayKills": 61,
+        "recordedAt": 1798556400000,
+        "recordedByName": "官网数据快照"
+      }
     },
     {
       "id": "fx_05",
@@ -290,7 +297,7 @@
       }
     }
   ],
-  "dataAsOf": "2026-12-28",
+  "dataAsOf": "2026-12-29",
   "source": "第三届不朽杯官网",
-  "seedVersion": 5
+  "seedVersion": 6
 }
