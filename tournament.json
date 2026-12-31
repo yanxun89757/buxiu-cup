@@ -255,10 +255,17 @@
       "bestOf": 2,
       "home": "chaoshen",
       "away": "qiwuhai",
-      "status": "pending",
-      "scheduledAt": null,
+      "status": "finished",
+      "scheduledAt": 1798639114000,
       "scheduleNote": "",
-      "result": null
+      "result": {
+        "homeScore": 2,
+        "awayScore": 0,
+        "homeKills": 82,
+        "awayKills": 79,
+        "recordedAt": 1798642800000,
+        "recordedByName": "官网数据快照"
+      }
     },
     {
       "id": "fx_09",
@@ -297,7 +304,7 @@
       }
     }
   ],
-  "dataAsOf": "2026-12-29",
+  "dataAsOf": "2026-12-30",
   "source": "第三届不朽杯官网",
-  "seedVersion": 6
+  "seedVersion": 7
 }
